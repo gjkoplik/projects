@@ -4,7 +4,7 @@ template = "index.html"
 
 # Software for Applied Math Research
 
-I'm a senior software engineer at [Geometric Data Analytics](https://geomdata.com/) in Durham, NC. I own systems end-to-end: database design, containerized backends, CI/CD, authentication, and user-facing frontends, including infrastructure serving generative AI applications.
+I'm a software engineer at [OpenTeams](https://openteams.com/). I own systems end-to-end: database design, containerized backends, CI/CD, authentication, and user-facing frontends, including infrastructure serving generative AI applications.
 
 I'm the creator and maintainer of [Hiveplotlib](https://hiveplotlib.readthedocs.io/stable/), an open-source Python package for visualizing network data with hive plots.
 
@@ -14,6 +14,7 @@ I care about making research usable: turning models and math into tools that rea
 <a href="https://github.com/gjkoplik" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
 <a href="https://gitlab.com/gjkoplik" aria-label="GitLab"><i class="fa-brands fa-gitlab"></i></a>
 <a href="https://x.com/hiveplotlib" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+<a href="https://www.youtube.com/@hiveplotlib" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
 <a href="https://www.linkedin.com/in/garykoplik/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
 <a href="mailto:gary.koplik@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
 </div>
