@@ -15,7 +15,6 @@ I created hiveplotlib, an open-source Python package for generating hive plots. 
 <a href="https://gitlab.com/hiveplotlib/hiveplotlib"><i class="fa-brands fa-gitlab"></i>GitLab</a>
 <a href="https://pypi.org/project/hiveplotlib/"><i class="fa-brands fa-python"></i>PyPI</a>
 <a href="https://hiveplotlib.readthedocs.io/stable/"><i class="fa-solid fa-book"></i>Documentation</a>
-<a href="https://medium.com/data-science/introducing-hiveplotlib-31014cefc7ac"><i class="fa-solid fa-newspaper"></i>Blog post</a>
 <a href="https://www.youtube.com/@hiveplotlib"><i class="fa-brands fa-youtube"></i>YouTube</a>
 <a href="https://x.com/hiveplotlib"><i class="fa-brands fa-x-twitter"></i>X (Twitter)</a>
 </p>
