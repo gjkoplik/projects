@@ -7,18 +7,22 @@ Software engineer with 8 years of experience taking cloud applications from idea
 
 ## Experience
 
+### OpenTeams, Remote
+
+**Senior Software Engineer** (November 2026 - present)
+
 ### Geometric Data Analytics, Durham, NC
 
-**Senior Software Engineer** (June 2021 - present)
+**Senior Software Engineer** (2021 - 2026)
 
 - *Lead Engineer, U.S. Forest Service ClassiFuel Project*: Designed full system architecture (FastAPI backends, Panel frontend, MongoDB) for an authenticated web app supporting expert image labeling. Built a cloud-deployed database with credentialed access and automated new-user onboarding via Auth0 and SMTP. Integrated semi-supervised and supervised learning into the backend to support an active learning framework in the frontend. Supervised an internal research effort to evaluate and improve modeled surface fuel density against ground truth data collected by USFS collaborators.
-- *Lead Engineer, LLM-Assisted Ship Design Project*: Containerized RAG and diffusion model backends into microservices with one-click CI/CD to Google Cloud Run, abstracting cloud complexity from other developers. Translated naval architect needs into an authenticated frontend supporting design generation, modification, and evaluation via a chat interface that sped up design workflows from days to minutes.
+- *Lead Engineer, LLM-Assisted Ship Design Project*: Containerized backends into microservices with one-click CI/CD to Google Cloud Run, abstracting cloud complexity from other developers. Translated naval architect needs into an authenticated frontend supporting design generation, modification, and evaluation via a chat interface that sped up design workflows from days to minutes.
 - *Principal Investigator, SMoLDER (USDA Phase I SBIR)*: Built a FastAPI backend and client-side web application (Panel + Pyodide) for real-time probabilistic radio repeater coverage around wildfires. Coordinated technical development with four internal team members and led customer discovery.
 - *Lead Engineer, DARPA Ocean of Things*: Built CI/CD pipelines for automated testing, containerization, and deployment to a custom AWS GovCloud environment. Created and visualized geometric data products from Kafka-streamed sensor data for a continuously shifting network of floats in the ocean, in a multi-developer codebase. Presented progress to DARPA biweekly and coordinated collaboration with other DARPA performers.
-- *Onboarding*: Tailor a technical training regimen for each new hire covering collaborative software engineering: git workflow, repository setup, Python environments, testing and coverage, CI/CD, and documentation.
-- *Visualization practice*: Teach visualization best practices internally, consult on projects to produce more interpretable standalone visualizations for stakeholders, and give company-wide talks on topics from client-side web app deployment to explanatory visualization.
+- *Onboarding*: Tailored a technical training regimen for each new hire covering collaborative software engineering: git workflow, repository setup, Python environments, testing and coverage, CI/CD, and documentation.
+- *Visualization practice*: Taught visualization best practices internally, consulted on projects to produce more interpretable standalone visualizations for stakeholders, and gave company-wide talks on topics from client-side web app deployment to explanatory visualization.
 
-**Data Scientist** (June 2018 - June 2021)
+**Data Scientist** (2018 - 2021)
 
 - Worked on government projects funded by organizations including DARPA, the Air Force Research Lab, and the Laboratory for Analytic Sciences, on topics spanning computational biology, Internet of Things, military logistics, and cryptocurrencies.
 - Developed software in a distributed, agile environment on projects with as many as eight developers. Trained classification models in Scikit-Learn. Built static and dynamic visualizations.
