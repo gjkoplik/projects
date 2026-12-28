@@ -4,7 +4,7 @@ template = "index.html"
 
 # Software for Applied Math Research
 
-I'm a software engineer at [OpenTeams](https://openteams.com/). I own systems end-to-end: database design, containerized backends, CI/CD, authentication, and user-facing frontends, including infrastructure serving generative AI applications.
+I'm a senior software engineer at [OpenTeams](https://openteams.com/). I own systems end-to-end: database design, containerized backends, CI/CD, authentication, and user-facing frontends, including infrastructure serving generative AI applications.
 
 I'm the creator and maintainer of [Hiveplotlib](https://hiveplotlib.readthedocs.io/stable/), an open-source Python package for visualizing network data with hive plots.
 
